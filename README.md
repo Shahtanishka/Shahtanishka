@@ -12,7 +12,7 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech in Computer Engineering (2026) from **PES's College of Engineering, Phaltan**, CGPA **8.41 / 10**
+- 🎓 B.Tech in Computer Engineering (2026), CGPA **8.41 / 10**
 - 🔭 Currently working on **[CiviCare](https://github.com/Shahtanishka/CiviCare)** and **[ask-a-care-resource](https://github.com/Shahtanishka/ask-a-care-resource)** (RAG project)
 - 🌱 Currently learning **AWS, MLOps, RAG, and system design**
 - 💬 Ask me about **Python, FastAPI, XGBoost, MLflow, recommendation systems, RAG**
