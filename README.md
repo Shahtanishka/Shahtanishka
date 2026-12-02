@@ -61,9 +61,10 @@ A hybrid engine combining content-based filtering (TF-IDF + cosine similarity) w
 
 ---
 
-### 🤖 [ask-a-care-resource](https://github.com/Shahtanishka/ask-a-care-resource): RAG Project
-[One or two lines on what it does, e.g. "A retrieval-augmented question-answering app that answers questions from care resource documents."]
-- [Tools used, e.g. LangChain, FAISS, Gemini/OpenAI]
+### 🤖 [ask-a-care-resource](https://github.com/Shahtanishka/ask-a-care-resource): RAG Question-Answering App
+A retrieval-augmented generation app that answers questions from care-resource documents with grounded, source-based responses.
+- Document chunking, embeddings, and vector search for retrieval
+- LLM-generated answers based only on the retrieved context
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
