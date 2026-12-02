@@ -1,19 +1,11 @@
 <!-- BANNER -->
 <h1 align="center">Hi 👋, I'm Tanishka Shah</h1>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Tanishka%20Shah&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ML%20%26%20Full-Stack%20Developer&descAlignY=55&descSize=20" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9FD9&center=true&vCenter=true&width=600&lines=B.Tech+Computer+Engineering+Graduate+2026;Machine+Learning+%7C+MLOps+%7C+FastAPI;From+notebook+to+deployment+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
 
 <p align="center">
   <a href="mailto:shahtanishka14@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/tanishka-shah-6b88672a5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Shahtanishka"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Shahtanishka&label=Profile%20views&color=2c5364&style=for-the-badge" />
 </p>
 
 ---
@@ -87,7 +79,7 @@ A Java-based system for managing blood bank donors, inventory, and requests.
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,fastapi,react,postgres,mysql,aws,git,github,sklearn,pandas,numpy,docker,linux" />
+  <img src="https://skillicons.dev/icons?i=python,java,fastapi,react,postgres,mysql,aws,github" />
 </p>
 
 | Area | Tools |
