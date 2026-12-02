@@ -24,9 +24,8 @@
 - 🔭 Currently working on **[CiviCare](https://github.com/Shahtanishka/CiviCare)** and **[ask-a-care-resource](https://github.com/Shahtanishka/ask-a-care-resource)** (RAG project)
 - 🌱 Currently learning **AWS, MLOps, RAG, and system design**
 - 💬 Ask me about **Python, FastAPI, XGBoost, MLflow, recommendation systems, RAG**
-- 📍 Based in Maharashtra, India
+- 📍 Based in India
 - 📫 Reach me at **shahtanishka14@gmail.com**
-- ⚡ Fun fact: **[add your own]**
 
 ---
 
